@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "lunar-calendar-cli"
+version = "0.1.0"
+description = "一个优雅的农历日期查询 CLI 工具"
+authors = ["PerryLink <novelnexusai@outlook.com>"]
+readme = "README.md"
+license = "Apache-2.0"
+packages = [{include = "lunar_calendar_cli", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.8"
+click = "^8.1.7"
+borax = "^4.1.0"
+rich = "^13.7.0"
+pyfiglet = "^1.0.2"
+python-dateutil = "^2.8.2"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.3"
+black = "^23.12.1"
+flake8 = "^7.0.0"
+
+[tool.poetry.scripts]
+lunar = "lunar_calendar_cli.cli:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
