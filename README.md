@@ -2,9 +2,8 @@
 
 > An elegant CLI tool for querying Chinese lunar calendar dates
 
-[![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/)
+[![Python Version](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-green)](LICENSE)
-[![PyPI](https://img.shields.io/pypi/v/lunar-calendar-cli)](https://pypi.org/project/lunar-calendar-cli/)
 
 ---
 
@@ -22,13 +21,13 @@
 ### Install with pipx (recommended)
 
 ```bash
-pipx install lunar-calendar-cli
+pipx install git+https://github.com/PerryLink/lunar-calendar-cli.git
 ```
 
 ### Install with pip
 
 ```bash
-pip install lunar-calendar-cli
+pip install git+https://github.com/PerryLink/lunar-calendar-cli.git
 ```
 
 ### Install from source
@@ -106,9 +105,8 @@ Licensed under the [Apache License 2.0](LICENSE).
 
 > 一个优雅的农历日期查询 CLI 工具
 
-[![Python 版本](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/)
+[![Python 版本](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
 [![许可证](https://img.shields.io/badge/license-Apache%202.0-green)](LICENSE)
-[![PyPI](https://img.shields.io/pypi/v/lunar-calendar-cli)](https://pypi.org/project/lunar-calendar-cli/)
 
 ---
 
@@ -126,13 +124,13 @@ Licensed under the [Apache License 2.0](LICENSE).
 ### 使用 pipx 安装（推荐）
 
 ```bash
-pipx install lunar-calendar-cli
+pipx install git+https://github.com/PerryLink/lunar-calendar-cli.git
 ```
 
 ### 使用 pip 安装
 
 ```bash
-pip install lunar-calendar-cli
+pip install git+https://github.com/PerryLink/lunar-calendar-cli.git
 ```
 
 ### 从源码安装
